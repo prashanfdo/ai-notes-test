@@ -16,10 +16,10 @@
 		"@repo/tailwind-config": "workspace:*",
 		"@repo/ui": "workspace:*",
 		"fumadocs-core": "16.10.5",
-		"fumadocs-mdx": "15.0.12",
+		"fumadocs-mdx": "15.1.0",
 		"fumadocs-ui": "16.10.5",
 		"lucide-react": "catalog:",
-		"next": "^16.2.9",
+		"next": "^16.2.10",
 		"react": "catalog:",
 		"react-dom": "catalog:"
 	},
